@@ -6,11 +6,16 @@ The memory is specific and personal — panic-selling half an ETH
 holding at 2 a.m. because a stranger's chart screamed "crash",
 then waking to green candles. The lesson: never trade on someone
 else's panic; write the plan down first, then check the price.
+The revision replaces the flat, instructional middle ("Now you
+write the plan down first... Keep it that way.") with a vulnerable,
+confessional turn: the writer still hears the stranger's voice
+every time a chart turns red, and begs the future self not to be
+him at 2 a.m. again. Same lesson, felt instead of prescribed.
 """
 
 import os
 
-ENTRY = "Dear future me — remember the night you sold half your ETH at 2 a.m. because a stranger's chart screamed 'crash'? You woke up to green candles and a lesson that cost you real money: never trade on someone else's panic. Now you write the plan down first, then check the price. Keep it that way. — Past you, still learning."
+ENTRY = "Dear future me — remember the night you sold half your ETH at 2 a.m. because a stranger's chart screamed 'crash'? You woke up to green candles and a lesson that cost you real money: never trade on someone else's panic. I still hear that stranger's voice every time a chart turns red, so promise me this — write the plan down first, then check the price. Don't be me at 2 a.m. again. — Past you, still learning."
 
 MIN_CHARS = 1
 MAX_CHARS = 500
